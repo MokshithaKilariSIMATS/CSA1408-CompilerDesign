@@ -1,0 +1,5 @@
+# Valid mission from the question paper
+MISSION med_run IF battery >= 40 AND wind < 25 AND time <= 18:30 THEN GOTO 13.0827 80.2707 ALT 120 LOG "Deliver medicine" ;
+
+// Mission with deliberate lexical errors
+MISSION bad_run IF battery >= 4x0 AND time <= 25:90 THEN GOTO 13.08.27 80.2707 ALT 100 @ LOG "No closing quote ;
